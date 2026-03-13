@@ -1,5 +1,10 @@
-FROM alpine
+FROM python:3.6-slim
 
-RUN apk add gcc make git linux-headers musl-dev
+LABEL author = "ath-maze"
+LABEL project = "hw0-docker-exercise"
 
-RUN git clone https://github.com/HewlettPackard/wireless-tools/ && cd wireless-tools/wireless_tools && make CFLAGS='-Wno-error -Wno-implicit-function-declaration -Wno-int-conversion'
+
+RUN echo "Compiling unique environment" > status.log
+RUN pip install urllib3==1.24.1
+
+CMD ["sh"]
