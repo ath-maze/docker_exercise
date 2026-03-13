@@ -8,7 +8,7 @@ on:
         docker_image:
           description: 'The Docker image to scan'
           required: true
-          default: 'ghcr.io/ath-maze/docker-exercise:latest'
+          default: 'ghcr.io/ath-maze/docker_exercise:latest'
 
 # env:
 #   REGISTRY: ghcr.io
